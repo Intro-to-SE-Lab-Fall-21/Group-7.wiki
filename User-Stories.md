@@ -1,6 +1,6 @@
 # Sprint 2 User Stories
 
-### 0002 View Emails
+### User Story 0002: [View Emails](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/1)
 Goal: The user should be able to open and view there email from inbox page<br><br>
 **Risk:** High<br><br>
 **Priority:** High<br><br>
