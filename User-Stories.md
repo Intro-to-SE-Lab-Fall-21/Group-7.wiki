@@ -12,7 +12,7 @@ Description: There is a need for the user to look at there inbox and select a em
 
 ***
 
-### 0003 Send Emails
+### User Story 0003: [Send Email](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/2)
 Goal: The user should be able to compose and email by click a Compose button<br><br>
 **Risk:** High<br><br>
 **Priority:** High<br><br>
@@ -23,7 +23,7 @@ Description: There is a need for the user to compose and send an email to the de
 2. There shall be only three text inputs: 'To', 'Subject', 'Body'<br>
 3. Create a Send button which allow the user to send the email to the desired recipient.
 ***
-### 0007 Style Compose inputs
+### User Story 0007: [Style Compose inputs](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/8)
 Goal: Create a user friendly compose form<br><br>
 **Risk:** High<br><br>
 **Priority:** High<br><br>
@@ -32,7 +32,7 @@ Description: There is a need to style the compose form and make it user friendly
 **_Task Breakdown_**<br>
 1. Use html and css for styling
 ***
-### 0004 Bug: Email Auto-Populate after user leave view
+### 0004 Bug: [Email Auto-Populate after user leave view](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/3)
 Goal: Stop the list from unnecessarily auto-populating when the user leaves the view<br><br>
 **Risk:** High<br><br>
 **Priority:** High<br><br>
@@ -43,7 +43,7 @@ Description: There is a need to fix an bug with the auto-populating that occurs 
 2. Fix bug
 ***
 # Sprint 3 User Stories
-### 0005 Send Attachments
+### User Story 0005: [Send Attachments](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/4)
 Goal: The user should be able to send an attachment with the email that they have composed<br><br>
 **Risk:** High<br><br>
 **Priority:** High<br><br>
@@ -54,7 +54,7 @@ Description: There is a need for the user to send attachments.<br><br>
 2. Display select file name
 3. Send attachment with the email
 ***
-### 0006 Open and Download Attachments
+### User Story 0006: [Open and Download Attachments](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/5)
 Goal: The user should be able to open and download attachments<br><br>
 **Risk:** High<br><br>
 **Priority:** High<br><br>
@@ -63,7 +63,7 @@ Description: There is a need for the user to open attachments sent to them by an
 **_Task Breakdown_**<br>
 1. Create a button that allows the user to download attachments
 ***
-### 0008 Replying to emails
+### User Story 0008: [Replying to emails](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/11)
 Goal: The user should be able to reply to read emails<br><br>
 **Risk:** High<br><br>
 **Priority:** High<br><br>
@@ -73,7 +73,7 @@ Description: There is a need for the user to reply to read emails<br><br>
 1. Create a reply button
 2. Allow the user to type into the body and send an email
 ***
-### 0009 Forwarding emails
+### User Story 0009: [Forwarding emails](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/12)
 Goal: The user should be able to forward their emails to other users<br><br>
 **Risk:** High<br><br>
 **Priority:** High<br><br>
@@ -83,7 +83,7 @@ Description: There is a need for the user to be able to forward their email to a
 1. Create a forward button
 2. Allow the user to forward email
 ***
-### 0010 Searching for emails
+### User Story 0010: [Searching for emails](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/13)
 Goal: The user should be able to search their inbox for an email<br><br>
 **Risk:** High<br><br>
 **Priority:** High<br><br>
@@ -94,7 +94,7 @@ Description: There is a need for the user to search their inbox for a desired em
 2. Create a search button
 3. Populate the list with the desired email
 ***
-### 0011 Style the selected email component
+### User Story 0011: [Style the selected email component](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/16)
 Goal: Style the view email page<br><br>
 **Risk:** High<br><br>
 **Priority:** High<br><br>
