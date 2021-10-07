@@ -1,5 +1,3 @@
-# User Stories
-
 # Sprint 2 User Stories
 
 ### 0002 View Emails
