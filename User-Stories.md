@@ -2,11 +2,11 @@
 
 ### 0002 View Emails
 Goal: The user should be able to open and view there email from inbox page<br><br>
-Risk: High<br><br>
-Priority: High<br><br>
-Points: 10<br><br>
+**Risk:** High<br><br>
+**Priority:** High<br><br>
+**Points:** 10<br><br>
 Description: There is a need for the user to look at there inbox and select a email to be open and read.<br><br>
-_Task Breakdown_<br>
+**_Task Breakdown_**<br>
 1. Every element in the list/scroll bar should be a clickable button<br>
 2. Once a element in the list is click, the user shall be navigated to a different screen where he/she can read the selected email<br>
 
@@ -14,92 +14,92 @@ _Task Breakdown_<br>
 
 ### 0003 Send Emails
 Goal: The user should be able to compose and email by click a Compose button<br><br>
-Risk: High<br><br>
-Priority: High<br><br>
-Points: 10<br><br>
+**Risk:** High<br><br>
+**Priority:** High<br><br>
+**Points:** 10<br><br>
 Description: There is a need for the user to compose and send an email to the desired recipient.<br><br>
-_Task Breakdown_<br>
+**_Task Breakdown_**<br>
 1. Create a Compose button that navigates to the send email screen<br>
 2. There shall be only three text inputs: 'To', 'Subject', 'Body'<br>
 3. Create a Send button which allow the user to send the email to the desired recipient.
 ***
 ### 0007 Style Compose inputs
 Goal: Create a user friendly compose form<br><br>
-Risk: Medium<br><br>
-Priority: Medium<br><br>
-Points: 6<br><br>
+**Risk:** High<br><br>
+**Priority:** High<br><br>
+**Points:** 10<br><br>
 Description: There is a need to style the compose form and make it user friendly.<br><br>
-_Task Breakdown_<br>
+**_Task Breakdown_**<br>
 1. Use html and css for styling
 ***
 ### 0004 Bug: Email Auto-Populate after user leave view
 Goal: Stop the list from unnecessarily auto-populating when the user leaves the view<br><br>
-Risk: High<br><br>
-Priority: High<br><br>
-Points: 10<br><br>
+**Risk:** High<br><br>
+**Priority:** High<br><br>
+**Points:** 10<br><br>
 Description: There is a need to fix an bug with the auto-populating that occurs inside the inbox. When the user leaves the screen and return the list auto-populates which adds duplicate email to the list.<br><br>
-_Task Breakdown_<br>
+**_Task Breakdown_**<br>
 1. Track down bugs and see what is causing it
 2. Fix bug
 ***
 # Sprint 3 User Stories
 ### 0005 Send Attachments
 Goal: The user should be able to send an attachment with the email that they have composed<br><br>
-Risk: High<br><br>
-Priority: High<br><br>
-Points: 10<br><br>
+**Risk:** High<br><br>
+**Priority:** High<br><br>
+**Points:** 10<br><br>
 Description: There is a need for the user to send attachments.<br><br>
-_Task Breakdown_<br>
+**_Task Breakdown_**<br>
 1. Create a button for opening File Explorer
 2. Display select file name
 3. Send attachment with the email
 ***
 ### 0006 Open and Download Attachments
 Goal: The user should be able to open and download attachments<br><br>
-Risk: High<br><br>
-Priority: High<br><br>
-Points: 9<br><br>
+**Risk:** High<br><br>
+**Priority:** High<br><br>
+**Points:** 10<br><br>
 Description: There is a need for the user to open attachments sent to them by another user<br><br>
-_Task Breakdown_<br>
+**_Task Breakdown_**<br>
 1. Create a button that allows the user to download attachments
 ***
 ### 0008 Replying to emails
 Goal: The user should be able to reply to read emails<br><br>
-Risk: High<br><br>
-Priority: High<br><br>
-Points: 9<br><br>
+**Risk:** High<br><br>
+**Priority:** High<br><br>
+**Points:** 10<br><br>
 Description: There is a need for the user to reply to read emails<br><br>
-_Task Breakdown_<br>
+**_Task Breakdown_**<br>
 1. Create a reply button
 2. Allow the user to type into the body and send an email
 ***
 ### 0009 Forwarding emails
 Goal: The user should be able to forward their emails to other users<br><br>
-Risk: High<br><br>
-Priority: High<br><br>
-Points: 9<br><br>
+**Risk:** High<br><br>
+**Priority:** High<br><br>
+**Points:** 10<br><br>
 Description: There is a need for the user to be able to forward their email to another user<br><br>
-_Task Breakdown_<br>
+**_Task Breakdown_**<br>
 1. Create a forward button
 2. Allow the user to forward email
 ***
 ### 0010 Searching for emails
 Goal: The user should be able to search their inbox for an email<br><br>
-Risk: High<br><br>
-Priority: High<br><br>
-Points: 9<br><br>
+**Risk:** High<br><br>
+**Priority:** High<br><br>
+**Points:** 10<br><br>
 Description: There is a need for the user to search their inbox for a desired email<br><br>
-_Task Breakdown_<br>
+**_Task Breakdown_**<br>
 1. Create an input box for searching
 2. Create a search button
 3. Populate the list with the desired email
 ***
 ### 0011 Style the selected email component
 Goal: Style the view email page<br><br>
-Risk: Medium<br><br>
-Priority: Medium<br><br>
-Points: 7<br><br>
+**Risk:** High<br><br>
+**Priority:** High<br><br>
+**Points:** 10<br><br>
 Description: There is a need to make the view email page user friendly and easy to read<br><br>
-_Task Breakdown_<br>
+**_Task Breakdown_**<br>
 1. Use Html and CSS for styling
 ***
