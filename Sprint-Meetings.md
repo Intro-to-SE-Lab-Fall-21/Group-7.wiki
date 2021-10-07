@@ -1,4 +1,4 @@
-#Sprint 2 meeting:
+# Sprint 2 meeting:
 ##  Meeting 1
 Date: 9/14/21 <br>
 Time: 3:30pm - 4:00pm <br>
