@@ -41,4 +41,56 @@ Description: There is a need to fix an bug with the auto-populating that occurs 
 _Task Breakdown_<br>
 1. Track down bugs and see what is causing it
 2. Fix bug
-
+***
+# Sprint 3 User Stories
+### 0005 Send Attachments
+Goal: The user should be able to send an attachment with the email that they have composed<br><br>
+Risk: High<br><br>
+Priority: High<br><br>
+Points: 10<br><br>
+Description: There is a need for the user to send attachments.<br><br>
+_Task Breakdown_<br>
+1. Create a button for opening File Explorer
+2. Display select file name
+3. Send attachment with the email
+***
+### 0006 Open and Download Attachments
+Goal: The user should be able to open and download attachments<br><br>
+Risk: High<br><br>
+Priority: High<br><br>
+Points: 9<br><br>
+Description: There is a need for the user to open attachments sent to them by another user<br><br>
+_Task Breakdown_<br>
+1. Create a button that allows the user to download attachments
+***
+### 0008 Replying to emails
+Goal: The user should be able to reply to read emails<br><br>
+Risk: High<br><br>
+Priority: High<br><br>
+Points: 9<br><br>
+Description: There is a need for the user to reply to read emails<br><br>
+_Task Breakdown_<br>
+1. Create a reply button
+2. Allow the user to type into the body and send an email
+***
+### 0009 Forwarding emails
+Goal: The user should be able to forward their emails to other users<br><br>
+Risk: High<br><br>
+Priority: High<br><br>
+Points: 9<br><br>
+Description: There is a need for the user to be able to forward their email to another user<br><br>
+_Task Breakdown_<br>
+1. Create a forward button
+2. Allow the user to forward email
+***
+### 0010 Searching for emails
+Goal: The user should be able to search their inbox for an email<br><br>
+Risk: High<br><br>
+Priority: High<br><br>
+Points: 9<br><br>
+Description: There is a need for the user to search their inbox for a desired email<br><br>
+_Task Breakdown_<br>
+1. Create an input box for searching
+2. Create a search button
+3. Populate the list with the desired email
+***
