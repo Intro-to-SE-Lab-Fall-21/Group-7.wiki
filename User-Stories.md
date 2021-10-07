@@ -94,3 +94,12 @@ _Task Breakdown_<br>
 2. Create a search button
 3. Populate the list with the desired email
 ***
+### 0011 Style the selected email component
+Goal: Style the view email page<br><br>
+Risk: Medium<br><br>
+Priority: Medium<br><br>
+Points: 7<br><br>
+Description: There is a need to make the view email page user friendly and easy to read<br><br>
+_Task Breakdown_<br>
+1. Use Html and CSS for styling
+***
