@@ -31,6 +31,6 @@ Time: 6:00pm - 6:25pm <br>
 Discussion: Briefly discuss approach for sprint 3 and cleaning the UI
 ## Meeting 3
 Date: 10/13/2021 <br>
-Time: 3:30pm - 4:00pm <br>
+Time: 3:30pm - 5:00pm <br>
 Discussion: Discussed and worked on Test_Plan_Template.docx
 
