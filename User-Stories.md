@@ -103,3 +103,13 @@ Description: There is a need to make the view email page user friendly and easy 
 **_Task Breakdown_**<br>
 1. Use Html and CSS for styling
 ***
+### User Story 0012: [Create draft](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/31)
+Goal: Give the user the ability to store an unsent message<br><br>
+**Risk:** High<br><br>
+**Priority:** High<br><br>
+**Points:** 10<br><br>
+Description: There is a need to store unsent messages in a data base<br><br>
+**_Task Breakdown_**<br>
+1. Create a button to save Drafts when in the compose form
+2. Grab data from form and pass to the Google Gmail API
+***
