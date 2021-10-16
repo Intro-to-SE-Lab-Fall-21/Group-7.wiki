@@ -113,3 +113,16 @@ Description: There is a need to store unsent messages in a data base<br><br>
 1. Create a button to save Drafts when in the compose form
 2. Grab data from form and pass to the Google Gmail API
 ***
+
+### User Story 0013: [Get Drafts](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/34)
+Goal: Get the user stored drafts from the Google Gmail API<br><br>
+**Risk:** High<br><br>
+**Priority:** High<br><br>
+**Points:** 10<br><br>
+Description: There is a need to get the drafts stored in the user Draft Inbox<br><br>
+**_Task Breakdown_**<br>
+1. Get drafts from Google Gmail API
+2. Store in an object and display it to the user
+3. Allow the user to click on the draft in the list
+4. Populate the draft form with the data
+***
