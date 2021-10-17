@@ -140,3 +140,18 @@ Description: There is a need to allow the user to select a draft from the list o
 4. Allow the user to make edits
 5. Allow the user to update/save the changes
 ***
+
+### User Story 0015: [Sending Drafts](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/40)
+Goal: To send drafts<br><br>
+**Risk:** High<br><br>
+**Priority:** High<br><br>
+**Points:** 10<br><br>
+Description: There is a need to allow the user to select a draft, edit it if they so choose and send the draft to the intended recipient<br><br>
+**_Task Breakdown_**<br>
+1. Allow the list to be clickable
+2. Grab the information of the click item
+3. Populate the form
+4. Allow the user to make edits
+5. Allow the user to send the draft
+***
+
