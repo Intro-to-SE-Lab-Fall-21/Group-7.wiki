@@ -126,3 +126,17 @@ Description: There is a need to get the drafts stored in the user Draft Inbox<br
 3. Allow the user to click on the draft in the list
 4. Populate the draft form with the data
 ***
+
+### User Story 0014: [Update Drafts](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/37)
+Goal: To update drafts<br><br>
+**Risk:** High<br><br>
+**Priority:** High<br><br>
+**Points:** 10<br><br>
+Description: There is a need to allow the user to select a draft from the list of drafts and edit/update it<br><br>
+**_Task Breakdown_**<br>
+1. Allow the list to be clickable
+2. Grab the information of the click item
+3. Populate the form
+4. Allow the user to make edits
+5. Allow the user to update/save the changes
+***
