@@ -155,3 +155,15 @@ Description: There is a need to allow the user to select a draft, edit it if the
 5. Allow the user to send the draft
 ***
 
+### User Story 0016: [Clean Up Code Base](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/45)
+Goal: Clean up code base for readability purpose<br><br>
+**Risk:** Medium<br><br>
+**Priority:** Medium-High<br><br>
+**Points:** 8<br><br>
+Description: There is a need to clean up the code base<br><br>
+**_Task Breakdown_**<br>
+1. Add comments
+2. Make sure variable names are descriptive
+3. Clean up code that is not being run
+***
+
