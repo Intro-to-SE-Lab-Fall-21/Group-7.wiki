@@ -167,3 +167,13 @@ Description: There is a need to clean up the code base<br><br>
 3. Clean up code that is not being run
 ***
 
+### User Story 0017: [Enhance the UI](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues)
+Goal: Make the UI more user friendly<br><br>
+**Risk:** Medium<br><br>
+**Priority:** High<br><br>
+**Points:** 9<br><br>
+Description: There is a need to make the user interface more inviting and cleaner<br><br>
+**_Task Breakdown_**<br>
+1. Use html to style and clean up the user interface
+***
+
