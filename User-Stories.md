@@ -177,3 +177,47 @@ Description: There is a need to make the user interface more inviting and cleane
 1. Use html to style and clean up the user interface
 ***
 
+# Sprint 4 User Stories
+
+### User Story 0018: [Add icons to buttons](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/48)
+Goal: Add Bootstap icons to button<br><br>
+**Risk:** Low<br><br>
+**Priority:** Low<br><br>
+**Points:** 4<br><br>
+Description: Add Bootstrap icons to buttons to make it more inviting and user friendly<br><br>
+**_Task Breakdown_**<br>
+1. Use Bootstrap to add icons to buttons
+***
+
+### User Story 0019: [Add refresh button](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/49)
+Goal: The user be able to refresh the inbox<br><br>
+**Risk:** High<br><br>
+**Priority:** High<br><br>
+**Points:** 9<br><br>
+Description: There is a need to allow the user to click a button and refresh their inbox list<br><br>
+**_Task Breakdown_**<br>
+1. Add a refresh button
+2.interact with Google Gmail API to refresh the list
+***
+
+### User Story 0020: [Enhance UI Pt 2](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/50)
+Goal: Add more enhancement to the User Front end<br><br>
+**Risk:** Medium<br><br>
+**Priority:** Medium<br><br>
+**Points:** 7<br><br>
+Description: There is a need to make the user experience better in this user story<br><br>
+**_Task Breakdown_**<br>
+1. Style the landing page
+2. Make any changes necessary that will benefit the user
+***
+
+### User Story 0021: [Add Client Logo](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/51)
+Goal: Display the email client logo<br><br>
+**Risk:** Low<br><br>
+**Priority:** Low<br><br>
+**Points:** 2<br><br>
+Description: There is a need to display the email clients logo after the user signs in<br><br>
+**_Task Breakdown_**<br>
+1. Add emails client to home page once the user logs in
+***
+
