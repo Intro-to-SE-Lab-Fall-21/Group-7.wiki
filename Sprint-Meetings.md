@@ -33,4 +33,8 @@ Discussion: Briefly discuss approach for sprint 3 and cleaning the UI
 Date: 10/13/2021 <br>
 Time: 3:30pm - 5:00pm <br>
 Discussion: Discussed and worked on Test_Plan_Template.docx
+## Meeting 4
+Date: 10/20/2021 <br>
+Time: 3:30pm - 5:15pm <br>
+Discussion: Finished Test_Plan_Template and demo our web application
 
