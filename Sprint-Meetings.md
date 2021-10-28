@@ -38,3 +38,8 @@ Date: 10/20/2021 <br>
 Time: 3:30pm - 5:15pm <br>
 Discussion: Finished Test_Plan_Template and demo our web application
 
+# Sprint 4 meeting:
+##  Meeting 1
+Date: 10/27/21 <br>
+Time: 3:00pm - 4:40pm <br>
+Discussion: Hosting our website and making it user friendly
