@@ -221,3 +221,13 @@ Description: There is a need to display the email clients logo after the user si
 1. Add emails client to home page once the user logs in
 ***
 
+### User Story 0022: [Move emails to trash and delete them ](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/58)
+Goal: Display the email client logo<br><br>
+**Risk:** High<br><br>
+**Priority:** High<br><br>
+**Points:** 10<br><br>
+Description: There is a need to delete emails in<br><br>
+**_Task Breakdown_**<br>
+1. Move emails to trash
+2. Inside of trash delete emails
+***
