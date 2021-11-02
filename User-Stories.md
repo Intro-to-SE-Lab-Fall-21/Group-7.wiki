@@ -231,3 +231,15 @@ Description: There is a need to delete emails in<br><br>
 1. Move emails to trash
 2. Inside of trash delete emails
 ***
+
+### User Story 0023: [Host G7-Email as a website](https://github.com/Intro-to-SE-Lab-Fall-21/Group-7/issues/62)
+Goal: Host G7-Email<br><br>
+**Risk:** High<br><br>
+**Priority:** High<br><br>
+**Points:** 10<br><br>
+Description: There is a need to host a live website using Amazon Web Services. The user should be able to type in the URL and navigate to G7-Email<br><br>
+**_Task Breakdown_**<br>
+1. Research AWS
+2. Report any findings
+3. Post the URL in the comments
+***
