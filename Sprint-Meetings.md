@@ -43,3 +43,8 @@ Discussion: Finished Test_Plan_Template and demo our web application
 Date: 10/27/21 <br>
 Time: 3:00pm - 4:40pm <br>
 Discussion: Hosting our website and making it user friendly
+
+##  Meeting 2
+Date: 11/03/21 <br>
+Time: 3:00pm - 3:40pm <br>
+Discussion: Next steps for our web application
