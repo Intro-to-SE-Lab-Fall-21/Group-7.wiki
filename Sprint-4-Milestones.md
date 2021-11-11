@@ -1,0 +1,1 @@
+In this sprint we will clean up any bug that are found, enhance the UI, optimize the code base, and add a refresh button. If there are more user stories that are need feel free to add more.
