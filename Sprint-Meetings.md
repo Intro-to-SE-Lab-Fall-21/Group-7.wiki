@@ -53,3 +53,8 @@ Discussion: Next steps for our web application
 Date: 11/10/21 <br>
 Time: 3:00pm - 3:20pm <br>
 Discussion: Validating that the URL for the Hosted website works
+
+##  Meeting 3
+Date: 11/17/21 <br>
+Time: 3:00pm - 3:35pm <br>
+Discussion: Testing final implementation
