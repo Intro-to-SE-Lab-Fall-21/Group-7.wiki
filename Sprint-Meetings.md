@@ -48,3 +48,8 @@ Discussion: Hosting our website and making it user friendly
 Date: 11/03/21 <br>
 Time: 3:00pm - 3:40pm <br>
 Discussion: Next steps for our web application
+
+##  Meeting 3
+Date: 11/10/21 <br>
+Time: 3:00pm - 3:20pm <br>
+Discussion: Validating that the URL for the Hosted website works
